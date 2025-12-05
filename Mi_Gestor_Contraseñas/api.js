@@ -26,9 +26,9 @@ class Api {
         return await res.json();
     }
 
-    // --- AQUÍ ESTABA EL PROBLEMA ---
+    
     async crearSitio(datos) {
-        // El servidor pide: /categories/EL_ID_DE_LA_CATEGORIA
+     
         const urlCorrecta = `${this.url}/categories/${datos.categoryId}`;
         
         console.log("Conectando a:", urlCorrecta);
@@ -40,7 +40,7 @@ class Api {
                 name: datos.name,
                 user: datos.user,
                 password: datos.password,
-                description: "Creado desde la web" // Dato extra que pide el servidor
+                description: "Creado desde la web" 
             })
         });
 
@@ -51,7 +51,7 @@ class Api {
         
         return await res.json();
     }
-    // -------------------------------
+  
 
     async borrarSitio(id) {
         await fetch(`${this.url}/sites/${id}`, { method: 'DELETE' });

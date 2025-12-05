@@ -1,4 +1,3 @@
-/* Estilos generales */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
@@ -7,13 +6,12 @@ body {
     height: 100vh;
 }
 
-/* --- Layout Principal (Index) --- */
 .contenedor-principal {
-    display: flex; /* Pone la barra al lado del contenido */
+    display: flex; 
     height: 100%;
 }
 
-/* Barra Lateral */
+
 aside {
     width: 300px;
     background-color: #ffffff;
@@ -23,17 +21,16 @@ aside {
     flex-direction: column;
 }
 
-/* Área principal (Derecha) */
+
 main {
-    flex: 1; /* Ocupa el resto del espacio */
+    flex: 1; 
     padding: 40px;
-    overflow-y: auto; /* Si hay muchos sitios, hace scroll */
+    overflow-y: auto; 
 }
 
-/* --- Elementos de la lista --- */
 .item-categoria {
     display: flex;
-    justify-content: space-between; /* Texto a la izq, botón a la der */
+    justify-content: space-between; 
     padding: 12px;
     border-bottom: 1px solid #eee;
     cursor: pointer;
@@ -44,20 +41,20 @@ main {
     background-color: #eef2f5;
 }
 
-/* Tarjetas de sitios */
+
 .card {
     background: white;
     padding: 20px;
     margin-bottom: 15px;
-    border-radius: 8px; /* Bordes redondeados */
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Sombra suave */
-    border-left: 5px solid #007bff; /* Decoración azul a la izquierda */
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    border-left: 5px solid #007bff; 
 }
 
-/* --- Formularios (Site.html) --- */
+
 .contenedor-centro {
     max-width: 500px;
-    margin: 50px auto; /* Centrado horizontal */
+    margin: 50px auto; 
     background: white;
     padding: 30px;
     border-radius: 10px;
@@ -70,10 +67,10 @@ input {
     margin: 8px 0 20px 0;
     border: 1px solid #ccc;
     border-radius: 4px;
-    box-sizing: border-box; /* Para que el padding no rompa el ancho */
+    box-sizing: border-box; 
 }
 
-/* --- Botones --- */
+
 button {
     padding: 10px 15px;
     border: none;
@@ -91,7 +88,7 @@ button {
 
 .btn-verde { background-color: #28a745; width: 100%; margin-top: 10px;}
 
-/* Enlaces estilo botón */
+
 .link-cancelar {
     display: inline-block;
     margin-left: 10px;

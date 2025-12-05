@@ -1,13 +1,13 @@
 const api = new Api();
 const idCategoria = localStorage.getItem('idCategoriaActual');
 
-// Comprobación de seguridad
+
 if (!idCategoria) {
     alert("⚠️ Error: No has entrado desde una categoría.");
     window.location.href = 'index.html';
 }
 
-// Generar pass
+
 document.getElementById('btnGenerar').addEventListener('click', () => {
     const chars = "ABCabc123!@#$";
     let pass = "";
@@ -15,9 +15,9 @@ document.getElementById('btnGenerar').addEventListener('click', () => {
     document.getElementById('pass').value = pass;
 });
 
-// GUARDAR
+
 document.getElementById('btnGuardar').addEventListener('click', async (e) => {
-    e.preventDefault(); // IMPORTANTE: Evita que la página parpadee
+    e.preventDefault(); 
 
     const nombre = document.getElementById('nombre').value;
     const usuario = document.getElementById('usuario').value;
@@ -29,9 +29,9 @@ document.getElementById('btnGuardar').addEventListener('click', async (e) => {
     }
 
     try {
-        // AQUÍ ESTÁ EL CAMBIO CLAVE: parseInt()
+        
         await api.crearSitio({
-            categoryId: parseInt(idCategoria), // Convertimos a número obligatorio
+            categoryId: parseInt(idCategoria), 
             name: nombre,
             user: usuario,
             password: pass
